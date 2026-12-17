@@ -53,7 +53,7 @@ export default function App() {
             <p>Sudah dikupas, siap digoreng atau diolah. Beli per bungkus atau grosir per pack.</p>
             <a className="btn" href="#harga">Lihat harga</a>
           </div>
-          <img src="./tumpukan.png" alt="Tumpukan lima bungkus kacang kupas" />
+          <img src="./produk-jrd.jpg" alt="Tumpukan kacang kupas Tuban asli JRD" />
         </section>
 
         <section id="harga" className="harga">
@@ -96,7 +96,10 @@ export default function App() {
         </section>
 
         <section className="kontak wrap">
-          <img src="./kemasan.png" alt="Kemasan kacang kupas Tuban" />
+          <div className="foto">
+            <img src="./kemasan-hijau.jpg" alt="Bungkus kacang kupas Tuban kemasan hijau" />
+            <img src="./stok-gudang.jpg" alt="Stok kacang kupas di gudang" />
+          </div>
           <div>
             <h2>Mau tanya stok atau kirim ke luar kota?</h2>
             <p>Hubungi kami di WhatsApp 0813-2349-4247.</p>
